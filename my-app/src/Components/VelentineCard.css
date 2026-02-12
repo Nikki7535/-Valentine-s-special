@@ -1,0 +1,48 @@
+.container{ 
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-color:pink;
+}
+
+.card{
+    background-color:white;
+    padding:40px;
+    border-radius:10px;
+    text-align:center;
+    width:500px;
+}
+
+.title {
+        color: #e511be;
+    }
+
+    .buttons{
+        position:relative;
+        height:80px;
+
+    }
+.yesButtton{
+    padding:12px 24px;
+    font-size:16px;
+    border-radius:25px;
+    background-color:#ff4d6d;
+    color:white;
+    cursor:pointer;
+    margin-right:20px;
+}
+.yesButtton:hover{
+    transform:scale(1.1);
+    transition:0.3s;
+}
+
+.noButton{
+    padding:12px 24px;
+    font-size:16px;
+    border-radius:25px;
+    background-color:#ccc;
+    color:white;
+    cursor:pointer;
+}
